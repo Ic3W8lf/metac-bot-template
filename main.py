@@ -725,9 +725,9 @@ if __name__ == "__main__":
                 timeout=120,
                 allowed_tries=2,
             ),
-            "summarizer": "openrouter/google/gemma-4-31b-it:free",
+            "summarizer": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
             "researcher": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-            "parser": "openrouter/google/gemma-4-31b-it:free",
+            "parser": "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
         },
     )
 
